@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <body>
+    <form action="">
+      <label for="user">username</label>
+      <input type="text" id="user" />
+      <br />
+      <label for="password">password</label>
+      <input type="password" id="password" />
+      <br />
+      <button type="submit">submit</button>
+    </form>
+
+    <p id="log-in-status">no-status yet</p>
+
+    <section id="section-input-min-max">
+      <input type="number" min="0" max="5" id="list-length" />
+      <ul class="list"></ul>
+    </section>
+
+    <section id="container-divs"></section>
+
+
+    <style>
+        section{
+            display: grid;
+            grid-template-columns: repeat(4, 250px);
+            gap: 1rem;
+        }
+
+        section div{
+            border: 2px solid black;
+            height: 250px;
+        }
+    </style>
+
+    <script src="index.js" defer></script>
+  </body>
+</html>
